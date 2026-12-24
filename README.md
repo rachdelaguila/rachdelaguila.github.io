@@ -2,8 +2,8 @@
 
 Personal website of **Rachelle Del Aguila**: one static page, no build step.
 
-- `site/index.html`: the whole page (copy, styles, script)
-- `site/work/*`: redirects from the previous site's project pages
-- `.github/workflows/deploy.yml`: publishes `site/` to GitHub Pages when `master` changes
+- `index.html`: the whole page (copy, styles, script)
+- `work/*`: redirects from the previous site's project pages
+- GitHub Pages serves the root of `master` directly. `.nojekyll` turns off the README fallback.
 
-Preview: `python3 -m http.server -d site 8000`, then open http://localhost:8000
+Preview: `python3 -m http.server 8000`, then open http://localhost:8000
