@@ -46,30 +46,31 @@ h1{font-size:clamp(52px,10vw,104px);line-height:.98}
 .links a:first-child,.links a:hover{background:var(--ink);color:var(--bg)}
 @media(min-width:1000px){.hero{min-height:760px;display:flex;align-items:center}.hero canvas{left:49%;width:51%;height:100%}.hero div{max-width:46%}h1{font-size:clamp(60px,7.4vw,100px)}}
 </style>
-<nav aria-label="Sections"><a href="#home">Rachelle</a><a href="#about">About</a><a href="#career">Career</a><a href="#projects">Projects</a><a href="#places">Places</a><a href="#quests">Community</a></nav>
+<nav aria-label="Sections"><a href="#home">Rachelle</a><a href="#about">About</a><a href="#career">Career</a><a href="#projects">Projects</a><a href="#places">Places</a><a href="#shelf">Shelf</a><a href="#quests">Community</a></nav>
 <main>
 <header class="hero" id="home">
 <canvas id="ribbon" role="img" aria-label="A red satin ribbon looping through the air"></canvas>
 <div><h1>Rachelle Del Aguila</h1>
-<p class="lead">Technology is only as powerful as what people do with it.</p>
-<p>I build AI products for finance, wellness and the people most software overlooks. Columbia MBA candidate and former professional ballet dancer.</p>
+<p class="lead">How do we build emerging tech that people can trust?</p>
+<p>So far I've answered it with a lending circle, a replacement for a fax machine and a calendar that knows how I slept.</p>
+<p><b>MBA Candidate, Columbia Business School</b></p>
 <p class="links"><a href="#projects">See my projects</a><a href="https://github.com/rachdelaguila">GitHub</a><a href="#contact">Say hello</a></p></div>
 </header>
 
 <style>
 #about{background:var(--soft)}#about .in{display:grid;gap:28px 6vw}
-#about p+p{margin-top:18px}.big{font-size:clamp(21px,2.5vw,27px);line-height:1.4}
+#about p+p{margin-top:18px}#about h2{margin-bottom:24px}.me{max-width:480px}.me svg{display:block;width:100%;height:auto}.big{font-size:clamp(21px,2.5vw,27px);line-height:1.4}
 #about dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;border-top:2px solid var(--ink);padding-top:22px}
-dt{font:clamp(32px,5vw,52px)/1 "Young Serif",serif;color:light-dark(#c92510,#ff7660)}dd{margin:8px 0 0;font-size:16px;line-height:1.4}
-@media(min-width:900px){#about .in{grid-template-columns:1fr 2fr}#about dl{grid-column:1/-1}}
+dt{font:clamp(25px,4.6vw,50px)/1 "Young Serif",serif;color:light-dark(#c92510,#ff7660)}dd{margin:8px 0 0;font-size:16px;line-height:1.4}
+@media(min-width:900px){#about .in{grid-template-columns:minmax(0,480px) 1fr;align-items:center}#about dl{grid-column:1/-1}}
 </style>
 <section class="band" id="about"><div class="in">
-<h2>Hi, I'm Rachelle</h2>
-<div><p class="big">I started on stage, moved to trading technology, and now work on AI strategy and product.</p>
-<p>I spent six years in fintech at SS&amp;C Eze and Wellington Management, turning fax-based and manual processes into software people trust with real money. Along the way I earned an MSc at the London School of Economics, studying data and society.</p>
-<p>Today I study technology and product management at Columbia, where I'm a first-generation MBA. I build with Claude Code, Cursor and Cloudflare Workers, and I am a certified Solidcore instructor.</p>
-<p>Three subjects keep my attention: responsible AI, consumer wellness, and cultural representation in business.</p></div>
-<dl><div><dt>6 years</dt><dd>in B2B fintech before business school</dd></div><div><dt>$3M</dt><dd>in annual vendor costs removed with one derivatives platform</dd></div><div><dt>25</dt><dd>clinician interviews behind a women's health AI strategy</dd></div></dl>
+<div class="me"><svg viewBox="0 0 1120 1090" role="img" aria-label="Rachelle Del Aguila, smiling and wearing glasses"><clipPath id="st"><path d="M560.0 40.0L577.4 41.8L594.5 47.2L610.9 55.9L626.4 67.7L640.8 82.0L653.9 98.2L665.8 115.8L676.4 134.2L685.9 152.7L694.4 170.7L702.3 187.8L709.8 203.6L717.2 217.7L724.8 230.1L732.7 240.8L741.2 250.0L750.3 257.8L759.8 264.9L769.5 271.8L779.8 278.0L791.2 283.3L803.8 287.6L817.9 290.9L833.7 293.6L851.0 295.8L869.7 298.0L889.5 300.6L910.0 303.9L930.7 308.3L951.2 314.2L970.7 321.6L988.7 330.9L1004.6 342.0L1018.0 354.9L1028.4 369.5L1035.5 385.5L1039.2 402.6L1039.3 420.5L1036.1 438.8L1029.7 457.2L1020.6 475.3L1009.2 492.8L996.1 509.5L981.9 525.3L967.3 540.0L952.8 553.7L938.9 566.5L926.3 578.5L915.1 589.9L905.6 600.9L897.9 611.8L891.9 622.7L887.2 633.8L883.4 645.1L879.8 656.4L877.1 668.1L875.6 680.5L875.4 693.8L876.6 708.3L878.9 724.1L882.1 741.3L885.8 759.8L889.5 779.4L892.7 799.9L894.9 821.0L895.7 842.2L894.6 863.1L891.3 883.1L885.7 901.7L877.5 918.4L866.9 932.8L853.9 944.5L838.7 953.3L821.8 958.9L803.4 961.5L783.9 961.1L763.9 958.0L743.7 952.6L723.8 945.3L704.4 936.7L685.9 927.3L668.3 917.8L651.9 908.6L636.6 900.2L622.3 893.1L608.8 887.5L596.1 883.6L583.9 881.2L571.9 880.2L560.0 880.0L548.1 880.2L536.1 881.2L523.9 883.6L511.2 887.5L497.7 893.1L483.4 900.2L468.1 908.6L451.7 917.8L434.1 927.3L415.6 936.7L396.2 945.3L376.3 952.6L356.1 958.0L336.1 961.1L316.6 961.5L298.2 958.9L281.3 953.3L266.1 944.5L253.1 932.8L242.5 918.4L234.3 901.7L228.7 883.1L225.4 863.1L224.3 842.2L225.1 821.0L227.3 799.9L230.5 779.4L234.2 759.8L237.9 741.3L241.1 724.1L243.4 708.3L244.6 693.8L244.4 680.5L242.9 668.1L240.2 656.4L236.6 645.1L232.8 633.8L228.1 622.7L222.1 611.8L214.4 600.9L204.9 589.9L193.7 578.5L181.1 566.5L167.2 553.7L152.7 540.0L138.1 525.3L123.9 509.5L110.8 492.8L99.4 475.3L90.3 457.2L83.9 438.8L80.7 420.5L80.8 402.6L84.5 385.5L91.6 369.5L102.0 354.9L115.4 342.0L131.3 330.9L149.3 321.6L168.8 314.2L189.3 308.3L210.0 303.9L230.5 300.6L250.3 298.0L269.0 295.8L286.3 293.6L302.1 290.9L316.2 287.6L328.8 283.3L340.2 278.0L350.5 271.8L360.2 264.9L369.7 257.8L378.8 250.0L387.3 240.8L395.2 230.1L402.8 217.7L410.2 203.6L417.7 187.8L425.6 170.7L434.1 152.7L443.6 134.2L454.2 115.8L466.1 98.2L479.2 82.0L493.6 67.7L509.1 55.9L525.5 47.2L542.6 41.8Z"/></clipPath><path d="M721.1 24.3L738.6 31.8L754.6 43.0L768.9 57.3L781.3 74.6L791.6 94.0L800.1 115.2L806.8 137.4L811.9 159.9L815.8 182.2L818.9 203.7L821.6 224.1L824.4 242.9L827.5 260.0L831.4 275.4L836.2 289.1L842.2 301.4L849.1 312.5L856.7 322.9L864.6 333.2L873.3 343.0L883.4 352.1L895.2 360.6L908.8 368.7L924.4 376.5L941.7 384.5L960.4 392.8L980.2 401.9L1000.5 411.9L1020.7 423.2L1040.1 435.8L1058.0 449.9L1073.7 465.4L1086.8 482.1L1096.6 499.8L1102.7 518.4L1104.9 537.3L1103.2 556.3L1097.6 575.0L1088.3 593.0L1075.8 610.1L1060.5 626.0L1043.0 640.5L1023.9 653.7L1004.1 665.6L984.1 676.2L964.6 685.8L946.1 694.7L929.0 703.1L913.7 711.3L900.3 719.8L888.7 728.6L878.9 738.1L870.5 748.1L862.9 758.6L855.5 769.2L848.9 780.6L843.4 793.0L838.9 806.8L835.5 822.3L832.8 839.5L830.6 858.4L828.5 878.8L826.0 900.4L822.7 922.8L818.2 945.5L812.2 967.8L804.3 989.2L794.5 1009.0L782.6 1026.6L768.8 1041.3L753.0 1052.9L735.7 1060.9L717.1 1065.1L697.6 1065.6L677.6 1062.3L657.5 1055.7L637.7 1046.0L618.4 1033.8L600.0 1019.8L582.6 1004.6L566.3 988.9L551.1 973.3L537.0 958.4L523.7 944.8L511.1 932.8L498.9 922.6L486.9 914.4L474.9 908.0L462.8 903.0L450.5 899.0L438.1 895.4L425.3 892.6L411.7 891.1L397.2 891.2L381.4 892.7L364.2 895.5L345.6 899.2L325.5 903.5L304.2 907.8L281.9 911.6L258.9 914.3L235.8 915.5L213.0 914.6L191.2 911.4L170.8 905.5L152.5 896.9L136.6 885.5L123.7 871.6L113.9 855.2L107.5 836.8L104.4 816.7L104.5 795.5L107.5 773.7L113.1 751.6L120.8 729.7L129.8 708.5L139.8 688.1L149.9 668.9L159.7 650.8L168.6 634.0L176.1 618.3L182.0 603.6L186.1 589.7L188.5 576.3L189.5 563.2L189.4 550.2L189.1 537.3L187.8 524.3L185.0 510.9L180.5 497.1L174.2 482.6L166.2 467.1L156.9 450.5L146.6 432.8L135.9 413.8L125.4 393.7L115.7 372.8L107.5 351.1L101.2 329.2L97.6 307.5L96.8 286.3L99.4 266.2L105.3 247.6L114.6 230.9L127.1 216.6L142.7 204.8L160.8 195.6L181.0 189.2L202.7 185.3L225.4 183.8L248.6 184.3L271.6 186.4L294.0 189.6L315.5 193.3L335.6 197.0L354.4 200.2L371.6 202.5L387.5 203.6L402.0 203.2L415.5 201.4L428.2 198.2L440.5 194.2L452.7 189.9L464.7 184.6L476.5 177.8L488.2 169.3L500.1 158.8L512.4 146.4L525.3 132.4L539.0 117.1L553.7 101.1L569.5 84.9L586.5 69.2L604.5 54.7L623.4 42.0L643.0 31.8L662.9 24.6L682.9 20.8L702.4 20.6Z" fill="var(--red)"/><path d="M560.0 18.0L578.2 19.9L596.0 25.5L613.1 34.7L629.3 46.9L644.3 61.8L658.0 78.8L670.4 97.2L681.5 116.3L691.4 135.6L700.3 154.5L708.6 172.3L716.4 188.8L724.1 203.5L732.0 216.5L740.3 227.7L749.2 237.2L758.7 245.4L768.6 252.8L778.8 260.0L789.5 266.5L801.3 272.0L814.5 276.4L829.3 280.0L845.7 282.7L863.8 285.1L883.3 287.4L904.0 290.1L925.4 293.5L947.1 298.1L968.4 304.2L988.7 312.0L1007.5 321.7L1024.2 333.3L1038.2 346.8L1049.0 362.0L1056.5 378.7L1060.3 396.6L1060.4 415.2L1057.0 434.4L1050.4 453.5L1040.9 472.4L1029.0 490.7L1015.3 508.2L1000.5 524.6L985.2 540.0L970.0 554.3L955.6 567.7L942.4 580.2L930.7 592.1L920.8 603.6L912.8 615.0L906.5 626.4L901.6 637.9L897.6 649.7L893.9 661.5L891.1 673.8L889.5 686.7L889.3 700.6L890.5 715.7L893.0 732.2L896.3 750.2L900.1 769.4L904.0 789.9L907.3 811.4L909.6 833.4L910.4 855.5L909.3 877.3L905.9 898.2L900.0 917.6L891.5 935.1L880.4 950.1L866.8 962.3L851.0 971.4L833.3 977.4L814.1 980.1L793.8 979.7L772.9 976.4L751.8 970.8L731.0 963.2L710.7 954.2L691.4 944.4L673.1 934.4L655.9 924.8L639.9 916.1L625.0 908.7L611.0 902.8L597.7 898.7L584.9 896.2L572.4 895.1L560.0 895.0L547.6 895.1L535.1 896.2L522.3 898.7L509.0 902.8L495.0 908.7L480.1 916.1L464.1 924.8L446.9 934.4L428.6 944.4L409.3 954.2L389.0 963.2L368.2 970.8L347.1 976.4L326.2 979.7L305.9 980.1L286.7 977.4L269.0 971.4L253.2 962.3L239.6 950.1L228.5 935.1L220.0 917.6L214.1 898.2L210.7 877.3L209.6 855.5L210.4 833.4L212.7 811.4L216.0 789.9L219.9 769.4L223.7 750.2L227.0 732.2L229.5 715.7L230.7 700.6L230.5 686.7L228.9 673.8L226.1 661.5L222.4 649.7L218.4 637.9L213.5 626.4L207.2 615.0L199.2 603.6L189.3 592.1L177.6 580.2L164.4 567.7L150.0 554.3L134.8 540.0L119.5 524.6L104.7 508.2L91.0 490.7L79.1 472.4L69.6 453.5L63.0 434.4L59.6 415.2L59.7 396.6L63.5 378.7L71.0 362.0L81.8 346.8L95.8 333.3L112.5 321.7L131.3 312.0L151.6 304.2L172.9 298.1L194.6 293.5L216.0 290.1L236.7 287.4L256.2 285.1L274.3 282.7L290.7 280.0L305.5 276.4L318.7 272.0L330.5 266.5L341.2 260.0L351.4 252.8L361.3 245.4L370.8 237.2L379.7 227.7L388.0 216.5L395.9 203.5L403.6 188.8L411.4 172.3L419.7 154.5L428.6 135.6L438.5 116.3L449.6 97.2L462.0 78.8L475.7 61.8L490.7 46.9L506.9 34.7L524.0 25.5L541.8 19.9Z" fill="#ffd05e"/><image href="rachelle.jpg" x="60" y="40" width="1000" height="1000" clip-path="url(#st)"/></svg></div>
+<div><h2>Hi, I'm Rachelle</h2><p class="big">I have been a professional ballet dancer, a concert photographer, a radio host and an Assistant Vice President.</p>
+<p>At Wellington, derivatives trades still moved by fax. I led the launch of the platform that replaced it: 3,000 trades a day, 40% fewer errors.</p>
+<p>This summer at Lambda Legal, I built a finance agent that has to ask a person before it acts.</p>
+<p>I have read <em>Everything I Know About Love</em> six times. I find local Vietnamese food anywhere I go. The best latte is still out there.</p></div>
+<dl><div><dt>Since 2016</dt><dd>building in fintech, from founding MoveUp to Wellington</dd></div><div><dt>$3M</dt><dd>in annual vendor costs removed with one derivatives platform</dd></div><div><dt>25</dt><dd>clinician interviews behind a women's health AI strategy</dd></div></dl>
 </div></section>
 
 <style>
@@ -93,7 +94,7 @@ dt{font:clamp(32px,5vw,52px)/1 "Young Serif",serif;color:light-dark(#c92510,#ff7
 <li>2019 to 2021<h3>SS&amp;C Eze</h3><b>Associate Engagement Specialist</b><p>Launched the firm's first trading API integrations with five enterprise clients.</p></li>
 <li>2021 to 2025<h3>Wellington Management</h3><b>Assistant Vice President</b><p>Led the launch of a derivatives platform that replaced fax-based and third-party processes.</p></li>
 <li>Summer 2025<h3>SymSense AI</h3><b>AI Product Strategy Intern</b><p>Shaped go-to-market and pricing for an autoimmune-care platform for women.</p></li>
-<li class="s">2025 to 2027<h3>Columbia Business School</h3><b>MBA, Technology and Product Management</b><p>Includes an exchange at London Business School.</p></li>
+<li class="s">2025 to 2027<h3>Columbia Business School</h3><b>MBA Candidate, Technology and Product Management</b><p>Includes an exchange at London Business School.</p></li>
 <li>Summer 2026<h3>Lambda Legal</h3><b>AI Strategy &amp; Operations, Office of the CTO</b><p>Prioritized AI use cases and built a finance-agent prototype with Claude.</p></li>
 </ul>
 <p class="key">Filled dots mark work. Open dots mark school.</p>
@@ -115,32 +116,37 @@ dt{font:clamp(32px,5vw,52px)/1 "Young Serif",serif;color:light-dark(#c92510,#ff7
 </style>
 <section class="band" id="projects"><div class="in">
 <h2>Things I've built</h2>
-<article><div><h3>MoveUp</h3><p class="r">Founder. YC Hackathon and Hult Prize finalist.</p><p>Families in many immigrant communities save and lend together in circles called tandas, huis or juntas. Banks never see it. I designed MoveUp to turn that record of trust into a credit history.</p><p><a href="https://devpost.com/software/moveup">See the hackathon project</a></p></div>
+<article><div><h3>MoveUp</h3><p class="r">Founder. YC Hackathon and Hult Prize finalist.</p><p>What would you do if you had to build your credit history from scratch today?</p><p>Many immigrant families already have an answer. Tandas, huis, juntas: circles of people who save and lend together. Banks never see them. I designed MoveUp to turn that trust into a credit history.</p><p><a href="https://devpost.com/software/moveup">See the hackathon project</a></p></div>
 <div class="pic move"><svg viewBox="0 0 500 300" role="img" aria-label="Eight neighbors in a lending circle, passing money around a shared credit history"><defs><g id="p"><path d="M-24 30C-24 6 24 6 24 30Z"/><circle cy="-6" r="13"/></g></defs><ellipse cx="250" cy="150" rx="180" ry="98" fill="none" stroke="#ffd05e" stroke-width="5" stroke-dasharray="2 15" stroke-linecap="round"/><g fill="#4d0a1c"><use href="#p" x="250" y="46"/><use href="#p" x="430" y="146"/><use href="#p" x="250" y="246"/><use href="#p" x="70" y="146"/></g><g fill="#fff1f3"><use href="#p" x="377" y="74"/><use href="#p" x="377" y="218"/><use href="#p" x="123" y="218"/><use href="#p" x="123" y="74"/></g><rect x="175" y="104" width="150" height="92" rx="12" fill="#f8c8d3"/><text x="250" y="130" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="16" fill="#35060f">Credit history</text><g fill="#4d0a1c"><rect x="195" y="170" width="18" height="12"/><rect x="221" y="162" width="18" height="20"/><rect x="247" y="154" width="18" height="28"/></g><g fill="#f23a1f"><rect x="273" y="146" width="18" height="36"/></g></svg></div>
 <ol class="arc"><li><b>2016, London</b>At LSE, four of us designed a lending platform to help refugees borrow and build a credit history. It became our Hult Prize entry.</li><li><b>2019, Y Combinator hackathon</b>In 12 hours, my teammate and I narrowed the idea. We stopped trying to be a lender and chose to sell one report to credit bureaus.</li><li><b>Late 2019, Boston</b>I joined SS&amp;C Eze and moved from designing one financial product to launching them with enterprise clients.</li></ol></article>
-<article><div><h3>HBA Ops Hub</h3><p class="r">Builder and Co-President, HBA Columbia</p><p>One automation system that runs a student club. It handles the admin work behind every event and tells the board when something breaks. I built it in Google Apps Script and wrote a setup guide so the next board can run it.</p></div>
+<article><div><h3>HBA Ops Hub</h3><p class="r">Builder and Co-President, HBA Columbia</p><p>An event goes on the calendar. The RSVPs come in, the budget updates and mentors get matched. When something breaks, the board gets a message.</p><p>I built it in Google Apps Script, then wrote a guide so the next board can run it without me.</p></div>
 <div class="pic ops"><i>Event planning</i><i>RSVPs</i><i>Budget tracking</i><i>Mentorship matching</i><i>Board updates</i></div></article>
-<article><div><h3>AlmaOS</h3><p class="r">Creator</p><p>A personal wellness operating system. It pulls in Apple Health data and turns it into four living orbs, inspired by James Turrell's light rooms. I built it on Cloudflare Workers with a retrieval layer that answers from my own data.</p><p><a href="#almaos">Read the case study</a></p></div>
+<article><div><h3>AlmaOS</h3><p class="r">Creator</p><p>My personal wellness operating system. Sleep, nutrition, movement and recovery become four living orbs, inspired by James Turrell's light. I built it on Cloudflare Workers, and it answers from my own data.</p><p><a href="#almaos">Read the case study</a></p></div>
 <div class="pic orbs"><i style="background:radial-gradient(#fff,#b9a5ff)">Sleep</i><i style="background:radial-gradient(#fff,#ffd05e)">Nutrition</i><i style="background:radial-gradient(#fff,#ff9a86)">Movement</i><i style="background:radial-gradient(#fff,#ffa9d3)">Recovery</i></div></article>
 </div></section>
 
 <style>
 #almaos{background:#4b0f38;color:#fde8f0}#almaos .top{display:grid;gap:20px 6vw}#almaos h3{font-size:clamp(25px,3vw,32px)}
 #almaos .top p+p{margin-top:16px}
-#flow{display:grid;gap:10px;margin:40px 0 12px}#flow li{background:#6d2352;border-radius:14px;padding:18px;font-weight:600;line-height:1.35}
-#flow li.me{background:#ffd05e;color:#35060f}#flow small{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+#demo{display:grid;gap:26px 5vw;margin-top:24px;background:#6d2352;border-radius:18px;padding:clamp(20px,3vw,34px)}
+#demo label{display:block;font-weight:600;font-size:18px}#demo output{color:#ffd05e}#slp{width:100%;height:44px;accent-color:#ffd05e;cursor:pointer}
+#demo .ck{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}#busy{width:22px;height:22px;accent-color:#ffd05e}
+.say{font:400 clamp(23px,2.6vw,30px)/1.2 "Young Serif",Georgia,serif;margin:16px 0 14px;min-height:2.4em}#demo small{font-size:14px;color:#fbd3e2}
+#plan{display:grid;gap:10px;align-content:start}#plan li{display:grid;grid-template-columns:76px 1fr;gap:12px;background:#fde8f0;color:#35060f;border-radius:12px;padding:13px 16px;line-height:1.35}
+#plan s{display:block;opacity:.6;font-size:15px}#plan li.ch{background:#ffd05e}#plan b{font-weight:600}
 .why{display:grid;gap:34px 4vw;margin-top:28px}.why h4{font:400 23px/1.2 "Young Serif",serif;margin:0 0 10px}.why li{border-top:2px solid #ffa9d3;padding-top:18px}.why p+p{margin-top:10px}.why b{color:#ffd05e}
 #almaos .sub{margin-top:clamp(44px,6vw,72px)}.now{display:grid;gap:24px 6vw;margin-top:20px}
-@media(min-width:800px){#almaos .top{grid-template-columns:1fr 1.6fr}#flow{grid-template-columns:repeat(5,minmax(0,1fr))}.why{grid-template-columns:repeat(3,minmax(0,1fr))}.now{grid-template-columns:1fr 1fr}}
+@media(min-width:800px){#almaos .top{grid-template-columns:1fr 1.6fr}#demo{grid-template-columns:1fr 1.15fr}.why{grid-template-columns:repeat(3,minmax(0,1fr))}.now{grid-template-columns:1fr 1fr}}
 </style>
 <section class="band" id="almaos"><div class="in">
-<div class="top"><h2>AlmaOS, up close</h2><div><p class="big">Wellness apps kept handing me more data and leaving every decision to me. So I built a system that decides in the morning and lets me live my day.</p><p>I had little time and no fixed routine. My health data and my calendar sat in separate places, and I was the one reconciling them. One principle guides the product: a good assistant sometimes tells you to do less.</p></div></div>
-<h3 class="sub">How a day works</h3>
-<ul id="flow"><li><small>System</small>My iPhone sends health data</li><li><small>System</small>Readings get checked and stored</li><li><small>System</small>My calendar joins the picture</li><li><small>System</small>One daily brief pulls it together</li><li class="me"><small>Me</small>I mark each step done, or adapt it</li></ul>
+<div class="top"><h2>AlmaOS, up close</h2><div><p class="big">My wellness apps knew everything about my body and nothing about my Tuesday.</p><p>So I built one that reads both and plans the day before I start it.</p></div></div>
+<h3 class="sub">Try a day</h3>
+<div id="demo"><div class="ctl"><label for="slp">I slept <output id="slpv" for="slp">5 hours</output></label><input id="slp" type="range" min="4" max="9" step="0.5" value="5"><label class="ck" for="busy"><input id="busy" type="checkbox" checked>My calendar is packed</label><p class="say" id="say" aria-live="polite"></p><small>A simplified demo with a made-up day.</small></div>
+<ul id="plan"></ul></div>
 <h3 class="sub">Three choices, and what each one cost</h3>
-<ul class="why"><li><h4>Decide once, in the morning</h4><p>Every small choice costs attention. A plan made early lets me follow it on autopilot.</p><p><b>The cost:</b> a morning plan goes stale when the day changes, so every step needs an Adapt button.</p></li>
+<ul class="why"><li><h4>Decide once, in the morning</h4><p>Every small choice costs attention. I would rather spend mine on the day itself.</p><p><b>The cost:</b> days change their minds. Every step needs an Adapt button.</p></li>
 <li><h4>One database holds the truth</h4><p>The first version saved data through GitHub. I moved it to a proper database, and AI search became a copy I can rebuild at any time.</p><p><b>The cost:</b> a bigger rebuild and more moving parts than simple files.</p></li>
-<li><h4>Show a gap, never a guess</h4><p>AlmaOS rejects a reading that looks wrong and logs it. It never adjusts the number to fit.</p><p><b>The cost:</b> some days show blanks. I trust the days that don't.</p></li></ul>
+<li><h4>Show a gap, never a guess</h4><p>When a reading looks wrong, AlmaOS rejects it and logs why. It never adjusts the number to fit.</p><p><b>The cost:</b> some days show blanks. I trust the days that don't.</p></li></ul>
 <h3 class="sub">What changed for me</h3>
 <p class="big" style="margin-top:16px;max-width:32em">I spend less time trying to remember what needs to get done, and more time doing meaningful work guided by my biomarkers.</p>
 <h3 class="sub">Where it stands</h3>
@@ -153,7 +159,21 @@ dt{font:clamp(32px,5vw,52px)/1 "Young Serif",serif;color:light-dark(#c92510,#ff7
 @media(min-width:760px){#places ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <section class="band" id="places"><div class="in"><h2>Places that shaped me</h2><ul>
-<li><h3>Boston</h3>Suffolk, SS&amp;C Eze, Wellington</li><li><h3>London</h3>LSE, then back for London Business School</li><li><h3>New York</h3>Columbia, and home now</li></ul></div></section>
+<li><h3>Boston</h3>Suffolk, SS&amp;C Eze, Wellington, and my years behind a camera.</li><li><h3>London</h3>I love London with devotion. First LSE, then back again for London Business School.</li><li><h3>New York</h3>Columbia. Home now.</li></ul></div></section>
+
+<style>
+#shelf .intro{margin-top:18px;max-width:36em}#shelf .piles{display:grid;gap:44px 6vw;margin-top:40px}
+#shelf h3{font-size:clamp(24px,3vw,30px);margin-bottom:18px}
+.pile{border-bottom:8px solid var(--ink)}.pile li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 14px;padding:12px 18px;border-radius:5px;line-height:1.25}
+.pile b{font:400 19px/1.2 "Young Serif",Georgia,serif}.pile span{font-size:14px}
+.read{display:grid;gap:20px 6vw;margin-top:56px;border-top:2px solid var(--ink);padding-top:26px}.read p+p{margin-top:8px}
+@media(min-width:800px){#shelf .piles,.read{grid-template-columns:1fr 1fr}#shelf .piles{align-items:end}}
+</style>
+<section class="band" id="shelf"><div class="in"><h2>My shelf</h2>
+<p class="intro">Two very different piles.</p>
+<div class="piles"><div><h3>Love and growing up</h3><ul class="pile"><li style="background:#f23a1f;color:#2b0410;width:100%;margin-left:0%"><b>Everything I Know About Love</b><span>Dolly Alderton</span></li><li style="background:#fff1f3;color:#35060f;width:85%;margin-left:5%"><b>Ghosts</b><span>Dolly Alderton</span></li><li style="background:#4d0a1c;color:#fde3e8;width:94%;margin-left:2%"><b>Conversations on Love</b><span>Natasha Lunn</span></li><li style="background:#ffd05e;color:#35060f;width:77%;margin-left:9%"><b>One Day</b><span>David Nicholls</span></li><li style="background:#a8123a;color:#fff1f3;width:89%;margin-left:4%"><b>Open Water</b><span>Caleb Azumah Nelson</span></li></ul></div><div><h3>Technology and power</h3><ul class="pile"><li style="background:#4d0a1c;color:#fde3e8;width:94%;margin-left:2%"><b>Weapons of Math Destruction</b><span>Cathy O'Neil</span></li><li style="background:#ffd05e;color:#35060f;width:77%;margin-left:9%"><b>Race After Technology</b><span>Ruha Benjamin</span></li><li style="background:#a8123a;color:#fff1f3;width:89%;margin-left:4%"><b>Automating Inequality</b><span>Virginia Eubanks</span></li><li style="background:#f23a1f;color:#2b0410;width:100%;margin-left:0%"><b>The Alignment Problem</b><span>Brian Christian</span></li></ul></div></div>
+<div class="read"><h3>I also write</h3><div><p><a href="https://rachdelaguila.substack.com/p/start-here">Start Here</a>, on the four kinds of rituals that make change last.</p><p><a href="https://substack.com/@rachdelaguila/note/c-308167902">What my two reading piles share</a>, a short note from August.</p></div></div>
+</div></section>
 
 <style>
 #quests{background:var(--soft)}#quests ul{margin-top:32px;display:grid;column-gap:5vw}
@@ -165,9 +185,9 @@ footer .links a,footer .links a:first-child{border-color:#fde3e8;background:none
 footer .links a:first-child,footer .links a:hover{background:#fde3e8;color:#4d0a1c}footer small{display:block;margin-top:56px;font-size:15px;color:#f8c8d3}
 </style>
 <section class="band" id="quests"><div class="in cols"><div><h2>Community</h2><ul><li><b>HBA Columbia</b><span>Co-President</span></li><li><b>CBS AI Clinic</b><span>Advisor</span></li><li><b>Hub Student Advisory Board</b><span>Member, Columbia</span></li><li><b>HOLA at SS&amp;C Eze</b><span>Helped start the firm's first Latinx employee group</span></li><li><b>The Consortium</b><span>Fellow</span></li><li><b>MLT</b><span>Fellow</span></li></ul></div>
-<div><h2>Off duty</h2><ul><li><b>Ballet</b><span>Former professional dancer</span></li><li><b>Solidcore</b><span>Certified instructor</span></li><li><b>Radio</b><span>Former show host</span></li></ul></div></div></section>
+<div><h2>Off duty</h2><ul><li><b>Ballet</b><span>Former professional dancer</span></li><li><b>Solidcore</b><span>Certified instructor</span></li><li><b>Photography</b><span>Concerts, festivals and portraits around Boston</span></li><li><b>Radio</b><span>Former show host</span></li></ul></div></div></section>
 </main>
-<footer class="band" id="contact"><div class="in"><h2>Say hello</h2><p>Write to me about AI products, wellness tech, or your favorite ballet.</p>
+<footer class="band" id="contact"><div class="in"><h2>Say hello</h2><p>Tell me what you're building, what you're reading, or where to find the best latte.</p>
 <p class="links"><a href="https://www.linkedin.com/in/rachdelaguila/">LinkedIn</a><a href="https://substack.com/@rachdelaguila">Substack</a><a href="https://github.com/rachdelaguila">GitHub</a></p>
 <small>© 2026 Rachelle Del Aguila. Built with Claude.</small></div></footer>
 <script>
@@ -199,6 +219,16 @@ const ro=new ResizeObserver(()=>{const d=Math.min(devicePixelRatio||1,2);W=c.cli
 ro.observe(c);
 if(!still){const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting});io.observe(c);
   const loop=ms=>{if(seen){last=ms;draw(ms)}requestAnimationFrame(loop)};requestAnimationFrame(loop);}
+const el=i=>document.getElementById(i),day=()=>{
+  const h=+el('slp').value,b=el('busy').checked,low=h<6,ok=h<7;
+  el('slpv').textContent=h+' hours';
+  el('say').textContent=low?(b?'Do less today. The day is already full.':'Rest first. Everything else can wait.'):ok?(b?'One hard thing, then stop.':'A steady day.'):(b?'You have the energy. Protect the hour.':'Go for it.');
+  const rows=[['7:00',low?'Sleep in 30 minutes':'Breakfast',low&&'Breakfast at 7'],
+    ['12:30',b?'Lunch away from the desk':'Lunch with a friend',0],
+    ['5:30',low?'A 30 minute walk':ok&&b?'Yoga':'Solidcore class',(low||(ok&&b))&&'Solidcore class'],
+    ['9:30',low?'Lights out early':b?'Plan tomorrow in 5 minutes':'Read a chapter',low&&'Read a chapter']];
+  el('plan').innerHTML=rows.map(([t,a,o])=>`<li class="${o?'ch':''}"><span>${t}</span><b>${o?`<s>${o}</s>`:''}${a}</b></li>`).join('')};
+el('slp').addEventListener('input',day);el('busy').addEventListener('change',day);day();
 const tr=document.getElementById('track'),go=d=>tr.scrollBy({left:d*tr.firstElementChild.offsetWidth,behavior:still?'auto':'smooth'});
 document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
 tr.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}});
