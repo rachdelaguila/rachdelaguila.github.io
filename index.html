@@ -93,16 +93,16 @@ dt{font:clamp(25px,4.6vw,50px)/1 "Young Serif",serif;color:light-dark(#c92510,#f
 </style>
 <section class="band" id="believe"><div class="in"><h2>Things I believe</h2><div id="chase" hidden><p id="tally" role="status">They move. Catch one.</p><div id="stage"></div><button id="all" type="button" aria-expanded="false" aria-controls="beliefs">Read them all</button></div>
 <ul id="beliefs">
-<li><b>The people closest to the work decide if a tool lives.</b><span>Lambda Legal, 2026</span></li>
-<li><b>Community counts as credit.</b><span>MoveUp, since 2016</span></li>
-<li><b>Start by asking who's missing.</b><span>My LSE thesis, 2017</span></li>
-<li><b>Failure stings. Going again is the brave part.</b><span>An essay I wrote in 2020</span></li>
-<li><b>Shame is a poor archivist.</b><span>From <a href="https://rachdelaguila.substack.com/p/start-here">Start Here</a>, on my Substack</span></li>
-<li><b>Own more of what you make.</b><span>Ghana, 2026</span></li></ul>
+<li><b>Listening is a radical act.</b><span>An essay I wrote in 2017</span></li>
+<li><b>An accent is your family's love, out loud.</b><span>An essay I wrote in 2020</span></li>
+<li><b>Bold effort belongs to everyone who shows up.</b><span>A letter I wrote in 2025</span></li>
+<li><b>Have the courage to not take failure personally.</b><span>Also from 2020</span></li>
+<li><b>Shame is a poor archivist. Ask what you learned.</b><span>From <a href="https://rachdelaguila.substack.com/p/start-here">Start Here</a>, on my Substack</span></li>
+<li><b>Own more of what you make.</b><span>After Ghana, 2026</span></li></ul>
 <script>
 (()=>{const $=i=>document.getElementById(i),box=$('chase'),st=$('stage'),list=$('beliefs'),all=$('all'),tally=$('tally');
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-const words=['Tools','Community',"Who's missing?",'Failure','Shame','Ownership'],
+const words=['Listening','Accents','Showing up','Failure','Shame','Ownership'],
  skin=[['#f23a1f','#2b0410'],['#4d0a1c','#fde3e8'],['#f8c8d3','#35060f'],['#a8123a','#fff1f3'],['#4b0f38','#fde3e8'],['#fff1f3','#35060f']];
 box.hidden=false;list.hidden=true;
 let W=0,H=0,R=0,O=0,open=null,seen=new Set(),mx=-1e4,my=-1e4,on=false,last=0;
@@ -113,7 +113,7 @@ const B=[...list.children].map((li,i)=>{const b=document.createElement('button')
 function size(){const nW=st.clientWidth,nH=st.clientHeight;R=nW<600?52:74;O=nW<600?132:168;B.forEach((o,i)=>{const c=nW<600?2:3,n=6/c;if(!W){o.x=nW*((i%c)+.5)/c;o.y=nH*(Math.floor(i/c)+.5)/n;o.r=R}else{o.x*=nW/W;o.y*=nH/H}});W=nW;H=nH}
 function grab(o){if(open===o)return;if(open){open.b.classList.remove('open');open.b.setAttribute('aria-expanded','false');open.b.setAttribute('aria-label','Read again: '+words[open.i])}
  open=o;seen.add(o.i);o.b.classList.add('open','got');o.b.setAttribute('aria-expanded','true');o.b.removeAttribute('aria-label');
- tally.textContent=seen.size<6?seen.size+' of 6 caught.':'All six. You were paying attention.'}
+ tally.textContent=seen.size<6?seen.size+' of 6 caught.':"All six. You're good company."}
 function step(ms){requestAnimationFrame(step);if(!on)return;const d=Math.min((ms-last)/1000,.04);last=ms;
  for(const o of B){o.g=o===open?O:R;o.r+=(o.g-o.r)*Math.min(1,d*9);
   if(o===open||o.b===document.activeElement&&o.b.matches(':focus-visible')){o.vx=o.vy=0}
