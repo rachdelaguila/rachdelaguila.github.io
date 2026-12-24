@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Static personal website for Rachelle Del Aguila, served by GitHub Pages from `site/`.
+Static personal website for Rachelle Del Aguila, served by GitHub Pages from the root of `master`.
 
 ## Non-negotiable rules
 
