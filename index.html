@@ -36,7 +36,9 @@ nav a{flex:none;padding:10px 11px;text-decoration:none;font-weight:500;font-size
 nav a:first-child{font-family:"Young Serif",serif;font-size:19px;margin-right:auto;padding-left:0}
 nav a:hover{text-decoration:underline}
 @media(max-width:760px){nav::after{content:"";position:sticky;right:calc(-1*max(5vw,16px));flex:0 0 44px;align-self:stretch;margin-left:-44px;background:linear-gradient(to right,transparent,var(--bg));pointer-events:none}nav a:last-of-type{margin-right:40px}}
-main p>a:not(.links a){display:inline-block;padding:11px 0;margin:-11px 0}#slp{min-height:44px}
+.more summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:end;gap:20px;min-height:48px}.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"+";flex:none;width:44px;height:44px;border:2px solid currentColor;border-radius:50%;display:grid;place-items:center;font:500 25px/1 Figtree,sans-serif}.more[open] summary::after{content:"\2212"}
+main p>a:not(.links a,.now a){display:inline-block;padding:11px 0;margin:-11px 0}#slp{min-height:44px}
 .hero{position:relative;overflow:hidden;min-height:900px;padding:clamp(28px,5vw,72px) max(5vw,16px)}
 .hero canvas{position:absolute;left:0;bottom:0;width:100%;height:42%}
 .hero div{position:relative;z-index:1;max-width:600px}
@@ -88,16 +90,16 @@ dt{font:clamp(25px,4.6vw,50px)/1 "Young Serif",serif;color:light-dark(#c92510,#f
 .key{padding:14px max(5vw,16px) 0;max-width:calc(1240px + 10vw);margin:auto;font-size:15px;color:#f8c8d3}
 </style>
 <section class="band" id="career">
-<header><h2>Career</h2><span><button id="prev" aria-label="Earlier roles">←</button><button id="next" aria-label="Later roles">→</button></span></header>
+<header><h2>Career</h2><span><button id="prev" aria-label="Newer roles">←</button><button id="next" aria-label="Earlier roles">→</button></span></header>
 <ul id="track" tabindex="0" aria-label="Career timeline">
-<li class="s">2012 to 2016<h3>Suffolk University</h3><b>BA, Government</b><p>International affairs, with minors in marketing and entrepreneurship.</p></li>
-<li class="s">2016 to 2017<h3>London School of Economics</h3><b>MSc, Data and Society</b><p>A Media and Communications degree on the ethics and governance of data. My thesis asked who gets included in civic tech, through a study of Code for Boston.</p></li>
-<li>2016 to 2019<h3>MoveUp</h3><b>Founder</b><p>Started during my master's at LSE. Designed a way to turn informal lending into a credit history.</p></li>
-<li>2019 to 2021<h3>SS&amp;C Eze</h3><b>Associate Engagement Specialist</b><p>Launched the firm's first trading API integrations with five enterprise clients.</p></li>
-<li>2021 to 2025<h3>Wellington Management</h3><b>Assistant Vice President</b><p>Led the launch of a derivatives platform that replaced fax-based and third-party processes.</p></li>
-<li>Summer 2025<h3>SymSense AI</h3><b>AI Product Strategy Intern</b><p>Shaped go-to-market and pricing for an autoimmune-care platform for women.</p></li>
-<li class="s">2025 to 2027<h3>Columbia Business School</h3><b>MBA Candidate</b><p>Technology and product management, with an exchange at London Business School.</p></li>
 <li>Summer 2026<h3>Lambda Legal</h3><b>AI Strategy &amp; Operations</b><p>In the Office of the CTO, prioritized AI use cases and built a finance-agent prototype with Claude.</p></li>
+<li class="s">2025 to 2027<h3>Columbia Business School</h3><b>MBA Candidate</b><p>Technology and product management, with an exchange at London Business School.</p></li>
+<li>Summer 2025<h3>SymSense AI</h3><b>AI Product Strategy Intern</b><p>Shaped go-to-market and pricing for an autoimmune-care platform for women.</p></li>
+<li>2021 to 2025<h3>Wellington Management</h3><b>Assistant Vice President</b><p>Led the launch of a derivatives platform that replaced fax-based and third-party processes.</p></li>
+<li>2019 to 2021<h3>SS&amp;C Eze</h3><b>Associate Engagement Specialist</b><p>Launched the firm's first trading API integrations with five enterprise clients.</p></li>
+<li>2016 to 2019<h3>MoveUp</h3><b>Founder</b><p>Started during my master's at LSE. Designed a way to turn informal lending into a credit history.</p></li>
+<li class="s">2016 to 2017<h3>London School of Economics</h3><b>MSc, Data and Society</b><p>A Media and Communications degree on the ethics and governance of data. My thesis asked who gets included in civic tech, through a study of Code for Boston.</p></li>
+<li class="s">2012 to 2016<h3>Suffolk University</h3><b>BA, Government</b><p>International affairs, with minors in marketing and entrepreneurship.</p></li>
 </ul>
 <p class="key">Filled dots mark work. Open dots mark school.</p>
 </section>
@@ -145,10 +147,10 @@ dt{font:clamp(25px,4.6vw,50px)/1 "Young Serif",serif;color:light-dark(#c92510,#f
 <h3 class="sub">Try a day</h3>
 <div id="demo"><div class="ctl"><label for="slp">I slept <output id="slpv" for="slp">5 hours</output></label><input id="slp" type="range" min="4" max="9" step="0.5" value="5"><label class="ck" for="busy"><input id="busy" type="checkbox" checked>My calendar is packed</label><p class="say" id="say" aria-live="polite"></p><small>A simplified demo with a made-up day.</small></div>
 <ul id="plan"></ul></div>
-<h3 class="sub">Three choices, and what each one cost</h3>
+<details class="more" id="choices" open><summary><h3 class="sub">Three choices, and what each one cost</h3></summary>
 <ul class="why"><li><h4>Decide once, in the morning</h4><p>Every small choice costs attention. I would rather spend mine on the day itself.</p><p><b>The cost:</b> days change their minds. Every step needs an Adapt button.</p></li>
 <li><h4>One database holds the truth</h4><p>The first version saved data through GitHub. I moved it to a proper database, and AI search became a copy I can rebuild at any time.</p><p><b>The cost:</b> a bigger rebuild and more moving parts than simple files.</p></li>
-<li><h4>Leave the gap</h4><p>When a reading looks wrong, AlmaOS rejects it and logs why.</p><p><b>The cost:</b> some days show blanks. I can live with a blank.</p></li></ul>
+<li><h4>Leave the gap</h4><p>When a reading looks wrong, AlmaOS rejects it and logs why.</p><p><b>The cost:</b> some days show blanks. I can live with a blank.</p></li></ul></details>
 <h3 class="sub">What changed for me</h3>
 <p class="big" style="margin-top:16px;max-width:32em">I spend less time trying to remember what needs to get done, and more time doing meaningful work guided by my biomarkers.</p>
 <h3 class="sub">Where it stands</h3>
@@ -158,10 +160,11 @@ dt{font:clamp(25px,4.6vw,50px)/1 "Young Serif",serif;color:light-dark(#c92510,#f
 <style>
 #places{background:var(--red);color:#2b0410}#places ul{display:grid;gap:28px;margin-top:36px}
 #places h3{font-size:clamp(40px,6vw,68px)}#places li{border-top:3px solid #2b0410;padding-top:16px;font-weight:500;font-size:18px}#places h3{margin-bottom:10px}
+#places .next{margin-top:48px;background:#2b0410;color:#ffd05e;border-radius:16px;padding:22px 26px;font:400 clamp(24px,3.6vw,42px)/1.2 "Young Serif",Georgia,serif}#places .next span{display:block;font:600 16px/1.4 Figtree,system-ui,sans-serif;color:#fde3e8;margin-bottom:6px}
 @media(min-width:760px){#places ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <section class="band" id="places"><div class="in"><h2>Places that shaped me</h2><ul>
-<li><h3>Boston</h3>Suffolk, SS&amp;C Eze, Wellington, and my years behind a camera.</li><li><h3>London</h3>I love London with devotion. First LSE, then back again for London Business School.</li><li><h3>NYC</h3>Columbia. Home now.</li></ul></div></section>
+<li><h3>Boston</h3>Suffolk, SS&amp;C Eze, Wellington, and my years behind a camera.</li><li><h3>London</h3>I love London with devotion. First LSE, then back again for London Business School.</li><li><h3>NYC</h3>Columbia. Home now.</li></ul><p class="next"><span>Next stops</span>Taiwan, Thailand, Singapore</p></div></section>
 
 <style>
 #shelf .intro{margin-top:18px;max-width:36em}#shelf .piles{display:grid;gap:44px 6vw;margin-top:40px}
@@ -234,6 +237,7 @@ const ro=new ResizeObserver(()=>{const d=Math.min(devicePixelRatio||1,2);W=c.cli
 ro.observe(c);
 if(!still){const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting});io.observe(c);
   const loop=ms=>{if(seen){last=ms;draw(ms)}requestAnimationFrame(loop)};requestAnimationFrame(loop);}
+if(matchMedia('(max-width:760px)').matches)document.getElementById('choices').open=false;
 const el=i=>document.getElementById(i),day=()=>{
   const h=+el('slp').value,b=el('busy').checked,low=h<6,ok=h<7;
   el('slpv').textContent=h+' hours';
